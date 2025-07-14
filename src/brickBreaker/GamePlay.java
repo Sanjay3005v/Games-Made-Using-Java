@@ -19,7 +19,7 @@ public class GamePlay extends JPanel implements KeyListener, ActionListener {
 	private int score = 0;
 	private int totalBricks = 21;
 	private Timer timer;
-	private int delay = 5;
+	private int delay = 10;
 	private int playerX = 310;
 	private int ballposX = 120;
 	private int ballposY = 350;
@@ -29,7 +29,6 @@ public class GamePlay extends JPanel implements KeyListener, ActionListener {
 	private MapGenerator map;
 
 	public GamePlay() {
-		// TODO Auto-generated constructor stub
 		map = new MapGenerator(3, 7);
 		addKeyListener(this);
 		setFocusable(true);
